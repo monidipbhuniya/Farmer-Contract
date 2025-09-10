@@ -1,0 +1,2 @@
+moni@gmail.com,Rice,1000,50
+moni@gmail.com,wheat,0,9.28842e-306
